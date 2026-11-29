@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Wahed+Pathan;Aspiring+Full-Stack+Developer+%26+Software+Tester" alt="Typing animation introducing Wahed Pathan" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Wahed+Pathan;Full-Stack+Developer+%26+Software+Tester" alt="Typing animation introducing Wahed Pathan" />
 
 ### Building useful things with code, data, and curiosity.
 
