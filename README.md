@@ -67,6 +67,14 @@
 
 </div>
 
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahedpathan2020-bit&theme=tokyo-night&hide_border=true" alt="Wahed's GitHub contribution graph" />
+
+</div>
+
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/wahed-pathan-18717b252/)
