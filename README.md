@@ -71,8 +71,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahedpathan2020-bit&theme=tokyo-night&hide_border=true" alt="Wahed's GitHub contribution graph" />
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahedpathan2020-bit&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Wahed's GitHub contribution graph" />
 </div>
 
 ## 🤝 Connect With Me
