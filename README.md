@@ -69,14 +69,14 @@
 
 ## 📈 Contribution Graph
 
-<div align="center">
+<!-- <div align="center">
 
 <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=wahedpathan2020-bit&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Wahed's GitHub contribution graph" />
 </div> -->
-![Contribution Graph](https://github-readme-stats.vercel.app/api?username=wahedpathan2020-bit&show_icons=true&theme=dark)
+<!--![Contribution Graph](https://github-readme-stats.vercel.app/api?username=wahedpathan2020-bit&show_icons=true&theme=dark)
 <a href="https://github.com/wahedpathan2020-bit">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=wahedpathan2020-bit&theme=dark" alt="GitHub Streak">
-</a>
+</a> -->
 
 ## 🤝 Connect With Me
 
